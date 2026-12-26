@@ -2,3 +2,5 @@ node_modules
 .next
 
 AGENTS.md
+*storybook.log
+storybook-static

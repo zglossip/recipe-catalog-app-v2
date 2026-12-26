@@ -1,0 +1,31 @@
+.rc-button {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.rc-button--primary {
+  background-color: darkcyan;
+  color: white;
+}
+
+.rc-button--secondary {
+  background-color: gray;
+  color: white;
+}
+
+.rc-button--danger {
+  background-color: darkred;
+  color: white;
+}
+
+.rc-button--size-sm {
+  padding: 1px;
+}
+
+.rc-button--size-md {
+  padding: 4px;
+}
+
+.rc-button--size-lg {
+  padding: 8px;
+}
