@@ -3,13 +3,18 @@
   border: 4px ridge gray;
 }
 
+.rc-card-title {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
 .rc-card-body {
   background-color: lightgray;
 }
 
 .rc-card-footer {
   display: flex;
-  flex-flow: row-reverse;
+  justify-content: end;
 }
 
 .rc-card-footer-element {
@@ -38,5 +43,5 @@
 }
 
 .rc-card-body--size-lg {
-  padding: 16px;
+  padding: 8px;
 }

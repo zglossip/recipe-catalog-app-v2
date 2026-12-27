@@ -19,6 +19,7 @@ function CancelButton({ cancelText, onCancel, className }: { cancelText: string;
   return <BaseButton
     className={className}
     label={cancelText}
+    variant="secondary"
     onClick={onCancel} />
 }
 
@@ -42,6 +43,9 @@ export default function BaseCard({
 }: BaseCardProps) {
   return (
     <div className={`rc-card rc-card--size-${size}`}>
+      <p className="rc-card-title">
+        {title}
+      </p>
       <div className={`rc-card-body rc-card-body--size-${size}`}>
         {children}
       </div>
