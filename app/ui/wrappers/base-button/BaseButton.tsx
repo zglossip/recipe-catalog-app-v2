@@ -1,3 +1,5 @@
+'use client';
+
 import './baseButton.css'
 
 export interface BaseButtonProps {
@@ -5,17 +7,21 @@ export interface BaseButtonProps {
   size?: 'sm' | 'md' | 'lg'
   label: string;
   onClick?: () => void;
+  className?: string
 }
 
 export default function BaseButton({
   variant = 'primary',
   size = 'md',
-  label,
+  className = '',
   ...props
 }: BaseButtonProps) {
   return (
-    <button className={`rc-button--${variant} rc-button--size-${size}`}>
-      {label}
+    <button
+      className={`rc-button rc-button--${variant} rc-button--size-${size} ` + className}
+      onClick={props.onClick}
+    >
+      {props.label}
     </button>
   )
 }
