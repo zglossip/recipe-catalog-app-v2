@@ -18,3 +18,9 @@ const meta = preview.meta({
 })
 
 export const Default = meta.story()
+
+export const Full = meta.story({
+  args: {
+    full: true
+  }
+})
