@@ -13,6 +13,12 @@ export interface BaseCardProps extends React.PropsWithChildren {
   onCancel?: () => void
 }
 
+function Title({ title }: { title?: string }) {
+  if (!title) return;
+
+  return <p className="rc-card-title">{title}</p>
+}
+
 function CancelButton({ cancelText, onCancel, className }: { cancelText: string; onCancel?: () => void; className: string; }) {
   if (!onCancel) return;
 
@@ -43,9 +49,7 @@ export default function BaseCard({
 }: BaseCardProps) {
   return (
     <div className={`rc-card rc-card--size-${size}`}>
-      <p className="rc-card-title">
-        {title}
-      </p>
+      <Title title={title} />
       <div className={`rc-card-body rc-card-body--size-${size}`}>
         {children}
       </div>
