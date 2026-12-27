@@ -4,3 +4,5 @@ node_modules
 AGENTS.md
 *storybook.log
 storybook-static
+
+.vitest/

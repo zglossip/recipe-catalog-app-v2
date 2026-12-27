@@ -1,5 +1,3 @@
-'use client';
-
 import { Recipe } from "@/app/lib/definitions";
 import BaseCard from "@/app/ui/wrappers/base-card/BaseCard";
 
