@@ -13,14 +13,20 @@ function Tags({ tags }: { tags: string[] }) {
   return <li>Tags: {tags.reduce((a, b) => a ? a + ", " + b : b, "")}</li>
 }
 
+function Source({ source }: { source?: string }) {
+  if (!source) return;
+
+  return <li>Source: {source}</li>
+}
+
 export default function RecipeCard({ recipe }: RecipeCardProps) {
   return (
-    <BaseCard title={recipe.name}>
+    <BaseCard title={recipe.name + " (ID: " + recipe.id + ")"}>
       <ul>
-        <li>ID: {recipe.id}</li>
         <li>Name: {recipe.name}</li>
         <li>Created: {recipe.created.toLocaleDateString()}</li>
         <Tags tags={recipe.tags} />
+        <Source source={recipe.source} />
       </ul>
     </BaseCard>
   )
