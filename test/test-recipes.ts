@@ -1,14 +1,14 @@
-import { Recipe, Ingredient } from "./definitions";
+import { Recipe } from "@/app/lib/definitions"
 
 const allRecipes: Recipe[] = [
   {
     id: 100,
-    created: new Date('2021-01-01'),
+    created: new Date(2021, 0, 1),
     name: 'Fried Rice',
     subRecipes: [
       {
         id: 101,
-        created: new Date('2021-01-01'),
+        created: new Date(2021, 0, 1),
         name: 'Fried Rice Seasoning',
         subRecipes: [],
         instructions: [
@@ -69,11 +69,11 @@ const allRecipes: Recipe[] = [
       }
     ],
     source: 'Myself',
-    tags: ['fav']
+    tags: ['fav', 'test']
   },
   {
     id: 101,
-    created: new Date('2021-01-01'),
+    created: new Date(2021, 0, 1),
     name: 'Fried Rice Seasoning',
     subRecipes: [],
     instructions: [
@@ -109,7 +109,7 @@ const allRecipes: Recipe[] = [
   },
   {
     id: 102,
-    created: new Date('2026-07-06'),
+    created: new Date(2026, 6, 6),
     name: 'Mug Cookie',
     subRecipes: [],
     instructions: [
@@ -146,6 +146,7 @@ const allRecipes: Recipe[] = [
   }
 ]
 
+export default allRecipes;
 // function generateIngredient(opt: Partial<Ingredient>): Ingredient {
 //   return {
 //     amount: .25,

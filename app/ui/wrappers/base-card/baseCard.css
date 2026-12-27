@@ -1,6 +1,6 @@
 .rc-card {
-  background-color: darkgray;
-  border: 4px ridge gray;
+  background-color: #34456B;
+  border: 4px ridge #3E346B;
 }
 
 .rc-card-title {
@@ -11,7 +11,7 @@
 }
 
 .rc-card-body {
-  background-color: lightgray;
+  background-color: #34616B;
 }
 
 .rc-card-footer {
