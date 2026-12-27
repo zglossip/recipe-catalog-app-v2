@@ -1,0 +1,10 @@
+.rc-input {
+  background-color: gray;
+  border-color: #eee;
+  border-width: 1px;
+}
+
+.rc-input-container {
+  display: flex;
+  flex-direction: column;
+}
